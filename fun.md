@@ -7,7 +7,7 @@
 <details>
 <summary>Click to find out 🍽️</summary>
 
-<b>Replace this with your answer!</b>
+<b>Fried Chicken!!!!</b>
 
 </details>
 
