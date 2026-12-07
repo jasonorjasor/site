@@ -19,8 +19,7 @@ This site is my <u>CSE 29 Lab 10</u> project.
 ## Find me
 
 - GitHub: [jasonorjasor](https://github.com/jasonorjasor)
-- Class website: [CSE 29](https://ucsd-cse29.github.io/fa26-clone/)
-
+- LinkedIn: [linkedin](https://www.linkedin.com/in/jason-wu-394b20310/)
 ---
 
 > "Studing for exams probably" 
