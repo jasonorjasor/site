@@ -23,4 +23,4 @@ This site is my <u>CSE 29 Lab 10</u> project.
 
 ---
 
-> "If you think you're done, you're probably not." (Lab 10)
+> "Studing for exams probably" 
